@@ -267,7 +267,7 @@ h1 em, h2 em { font-style: italic; font-weight: 500; color: var(--gold-soft); }
   color: var(--gold);
 }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
-.brand-name { font-family: var(--serif); font-size: 1.38rem; font-weight: 600; color: var(--ivory); letter-spacing: 0.01em; }
+.brand-name { font-family: var(--serif); font-size: 1.38rem; font-weight: 600; color: var(--ivory); letter-spacing: 0.01em; white-space: nowrap; }
 .brand-tag { margin-top: 3px; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); }
 
 .site-nav { margin-left: auto; }
@@ -1205,7 +1205,7 @@ figcaption { margin-top: 12px; font-size: 0.82rem; line-height: 1.5; color: var(
 }
 @media (max-width: 640px) {
   body { font-size: 1rem; }
-  .brand-name { font-size: 1.22rem; }
+  .brand-name { font-size: 1.12rem; }
   .brand-tag { font-size: 0.55rem; letter-spacing: 0.24em; }
   .brand-mark { width: 40px; height: 40px; font-size: 1.05rem; }
   .hero h1 { font-size: clamp(2.45rem, 10.5vw, 3.2rem); }
